@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Codex</title>
+<meta name="description" content="Worlds, sagas and lore by MandTeKad.">
+<meta name="theme-color" content="#0f1113">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%230f1113'/%3E%3Cpath d='M22 12v40M22 32l20-20M22 32l20 20' stroke='%23d8352a' stroke-width='6' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Alegreya+Sans:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header id="hdr">
+  <div class="hd">
+    <div class="top">
+      <a class="brand" href="#/"><span>ᚲ</span> CODEX</a>
+      <div class="tools" id="tools"></div>
+    </div>
+    <div class="wrow">
+      <select id="world" aria-label="Choose a world"></select>
+      <label class="shield" title="Hide everything revealed after this chapter">Spoiler shield · read to ch.
+        <input id="upto" type="number" min="0" inputmode="numeric" placeholder="all"></label>
+    </div>
+    <p class="wblurb" id="wblurb"></p>
+    <nav class="bar" id="tabs"></nav>
+  </div>
+</header>
+<div id="banner"></div>
+<main id="main"><p class="status">Opening the codex…</p></main>
+<footer class="foot">ᚠ ᚢ ᚦ ᚨ ᚱ ᚲ <span>Codex</span></footer>
+<div id="modal" role="dialog" aria-modal="true"><div class="dlg" id="dlg"></div></div>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
